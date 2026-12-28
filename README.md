@@ -117,6 +117,7 @@ def extract_features(signal, fs=30):
 - Multi-user profiles with historical tracking
 - Advanced hypertension risk scoring
 - Clinical validation studies
+- Add the 3D facial Support
 
 ## 🚨 Important Medical Disclaimer
 
