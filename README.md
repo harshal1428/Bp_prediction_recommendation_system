@@ -125,21 +125,5 @@ def extract_features(signal, fs=30):
 - Not a replacement for medical devices
 - Consult healthcare professionals for diagnosis
 - Designed for wellness tracking, not clinical use
-```
-👨‍💻 Contributors
-
-## 👥 Team Members
-
-- [@vedamehar](https://github.com/vedamehar) – Backend Developer
-- [@krishmore](https://github.com/krishmore) – Frontend Developer
-- [@aum-mishra](https://github.com/Aum-Mishra) – ML Engineer
-- [@piyushmishra](https://github.com/Piyush07Mishra) – Researcher & Backend Integration
-- [@saniyameshram](https://github.com/saniyameshram) – UI/UX Designer
-- [@krishmhashakhetri886](https://github.com/krishmhashakhetri886) – Data Analyst
-
-
-- 🧑‍🏫 Guide: Prof. Minal Barhate
-- 🎓 Department of Engineering Sciences and Humanities
-- 🏫 Vishwakarma Institute of Technology, Pune
 
 
